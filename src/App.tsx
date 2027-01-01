@@ -9,7 +9,7 @@ import type {
   Product,
   StoreSettings,
 } from './types.ts';
-import { DEFAULT_SETTINGS, SEED_CATEGORIES } from './data/seedCatalog.ts';
+import { DEFAULT_SETTINGS, SEED_CATEGORIES, SEED_PRODUCTS } from './data/seedCatalog.ts';
 import { api } from './lib/api.ts';
 import { Header } from './components/Header.tsx';
 import { Footer } from './components/Footer.tsx';
@@ -27,6 +27,12 @@ import { AboutPage, ContactPage, PolicyPage } from './pages/InfoPages.tsx';
 
 const CART_STORAGE_KEY = 'azan_traders_cart_v1';
 const WISHLIST_STORAGE_KEY = 'azan_traders_wishlist_v1';
+const DEFAULT_GATEWAYS: PaymentGatewayAvailability = {
+  cod: true,
+  bankTransfer: true,
+  safepayConfigured: false,
+  payfastConfigured: false,
+};
 
 function readStored<T>(key: string, fallback: T): T {
   try {
@@ -41,12 +47,7 @@ export default function App() {
   const [products, setProducts] = useState<Product[]>([]);
   const [categories, setCategories] = useState<Category[]>(SEED_CATEGORIES);
   const [settings, setSettings] = useState<StoreSettings>(DEFAULT_SETTINGS);
-  const [gateways, setGateways] = useState<PaymentGatewayAvailability>({
-    cod: true,
-    bankTransfer: true,
-    safepayConfigured: false,
-    payfastConfigured: false,
-  });
+  const [gateways, setGateways] = useState<PaymentGatewayAvailability>(DEFAULT_GATEWAYS);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState('');
 
@@ -63,13 +64,35 @@ export default function App() {
   const fetchBootstrap = useCallback(async () => {
     try {
       const data = await api.getBootstrap();
-      setProducts(data.products);
-      setCategories(data.categories);
-      setSettings(data.settings);
-      setGateways(data.gateways);
+      if (!data || typeof data !== 'object') {
+        throw new Error('Empty catalog response');
+      }
+      setProducts(Array.isArray(data.products) ? data.products : []);
+      setCategories(
+        Array.isArray(data.categories) && data.categories.length > 0
+          ? data.categories
+          : SEED_CATEGORIES
+      );
+      setSettings(
+        data.settings && typeof data.settings === 'object'
+          ? { ...DEFAULT_SETTINGS, ...data.settings }
+          : DEFAULT_SETTINGS
+      );
+      setGateways(
+        data.gateways && typeof data.gateways === 'object'
+          ? { ...DEFAULT_GATEWAYS, ...data.gateways }
+          : DEFAULT_GATEWAYS
+      );
       setLoadError('');
-    } catch (err) {
-      setLoadError(err instanceof Error ? err.message : 'Unable to load showroom catalog.');
+    } catch {
+      // Static hosts (e.g. Cloudflare Pages without a Node backend) or an uninitialized
+      // API serve HTML or errors on /api/bootstrap. Fall back cleanly to the bundled
+      // showroom catalog so the storefront, products, cart, and wishlist stay usable.
+      setProducts((prev) => (prev.length > 0 ? prev : SEED_PRODUCTS));
+      setCategories((prev) => (prev.length > 0 ? prev : SEED_CATEGORIES));
+      setSettings((prev) => prev || DEFAULT_SETTINGS);
+      setGateways(DEFAULT_GATEWAYS);
+      setLoadError('');
     } finally {
       setLoading(false);
     }

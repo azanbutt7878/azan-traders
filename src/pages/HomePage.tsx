@@ -50,16 +50,18 @@ export function HomePage({
 }: HomePageProps) {
   const [activeShowcase, setActiveShowcase] = useState<'featured' | 'best' | 'new'>('featured');
 
-  const categoryById = new Map(categories.map((c) => [c.id, c]));
+  const safeProducts = Array.isArray(products) ? products : [];
+  const safeCategories = Array.isArray(categories) ? categories : [];
+  const categoryById = new Map(safeCategories.map((c) => [c.id, c]));
 
   const showcaseProducts =
     activeShowcase === 'best'
-      ? products.filter((p) => p.isBestSeller)
+      ? safeProducts.filter((p) => p.isBestSeller)
       : activeShowcase === 'new'
-      ? products.filter((p) => p.isNewArrival)
-      : products.filter((p) => p.isFeatured);
+      ? safeProducts.filter((p) => p.isNewArrival)
+      : safeProducts.filter((p) => p.isFeatured);
 
-  const displayedProducts = (showcaseProducts.length > 0 ? showcaseProducts : products).slice(0, 6);
+  const displayedProducts = (showcaseProducts.length > 0 ? showcaseProducts : safeProducts).slice(0, 6);
 
   // Split headline cleanly at comma for intentional editorial rhythm when applicable
   const headlineParts = settings.heroHeadline.includes(',')
@@ -193,7 +195,7 @@ export function HomePage({
         </div>
 
         <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {categories.map((cat) => (
+          {safeCategories.map((cat) => (
             <button
               key={cat.id}
               type="button"
@@ -262,19 +264,25 @@ export function HomePage({
           Displayed items marked as Demo Item represent sample showroom pricing until your live inventory is uploaded via the Admin Console.
         </p>
 
-        <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {displayedProducts.map((product) => (
-            <ProductCard
-              key={product.id}
-              product={product}
-              category={categoryById.get(product.categoryId)}
-              isWishlisted={wishlist.includes(product.id)}
-              onToggleWishlist={onToggleWishlist}
-              onViewDetails={(slug) => onNavigate({ page: 'product', slug })}
-              onAddToCart={onAddToCart}
-            />
-          ))}
-        </div>
+        {displayedProducts.length > 0 ? (
+          <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {displayedProducts.map((product) => (
+              <ProductCard
+                key={product.id}
+                product={product}
+                category={categoryById.get(product.categoryId)}
+                isWishlisted={wishlist.includes(product.id)}
+                onToggleWishlist={onToggleWishlist}
+                onViewDetails={(slug) => onNavigate({ page: 'product', slug })}
+                onAddToCart={onAddToCart}
+              />
+            ))}
+          </div>
+        ) : (
+          <div className="mt-7 py-14 text-center border-y border-[#10211D]/15 text-sm text-[#3E4D49]">
+            No products are currently listed. Add products from the Admin Console to display them here.
+          </div>
+        )}
       </section>
 
       {/* 4. Full-Width Editorial Bathroom Inspiration Banner */}

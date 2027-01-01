@@ -19,11 +19,15 @@ async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
       ...(init?.headers || {}),
     },
   });
+  const contentType = res.headers.get('content-type') || '';
+  const isJson = contentType.toLowerCase().includes('application/json');
   let data: unknown = null;
-  try {
-    data = await res.json();
-  } catch {
-    data = null;
+  if (isJson) {
+    try {
+      data = await res.json();
+    } catch {
+      data = null;
+    }
   }
   if (!res.ok) {
     const errMsg =
@@ -31,6 +35,9 @@ async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
         ? (data as { error: string }).error
         : `Request failed (${res.status})`;
     throw new Error(errMsg);
+  }
+  if (!isJson || data === null || typeof data !== 'object') {
+    throw new Error('Backend API is unavailable or returned an unexpected response.');
   }
   return data as T;
 }

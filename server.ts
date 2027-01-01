@@ -339,10 +339,12 @@ if (fs.existsSync(SRC_ASSETS_DIR)) {
 // ---------- PUBLIC STOREFRONT ROUTES ----------
 
 app.get('/api/bootstrap', (_req, res) => {
+  const safeProducts = Array.isArray(store.products) ? store.products : [];
+  const safeCategories = Array.isArray(store.categories) ? store.categories : SEED_CATEGORIES;
   res.json({
-    products: store.products,
-    categories: [...store.categories].sort((a, b) => a.displayOrder - b.displayOrder),
-    settings: store.settings,
+    products: safeProducts,
+    categories: [...safeCategories].sort((a, b) => a.displayOrder - b.displayOrder),
+    settings: store.settings && typeof store.settings === 'object' ? store.settings : DEFAULT_SETTINGS,
     gateways: getGatewayAvailability(),
   });
 });
