@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #172D29;
+  --color-forest-light: #223F3A;
+  --color-slate-blue: #263C4A;
+  --color-champagne: #D6C4A5;
+  --color-champagne-muted: #BFA983;
+  --color-mist: #C7D0CF;
+  --color-ivory: #F5F3ED;
+  --color-ivory-deep: #ECE8DF;
+  --color-charcoal: #10211D;
+  --color-ink-muted: #3E4D49;
+
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+}
+
+@layer base {
+  html {
+    background-color: #F5F3ED;
+    color: #10211D;
+    font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    font-optical-sizing: auto;
+    letter-spacing: -0.02em;
+  }
+
+  .font-urdu {
+    font-family: "Noto Nastaliq Urdu", serif;
+    line-height: 2.1;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #263C4A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: subtleFadeUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Custom hairline scrollbar for refined feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F3ED;
+}
+::-webkit-scrollbar-thumb {
+  background: #C7D0CF;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #263C4A;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AZAN TRADERS — Premium Sanitary Ware & Ceramics",
+  "description": "Pakistan's architectural showroom and online store for premium ceramics, sanitary ware, commodes, vanity units, wash basins, faucets, shower systems, and porcelain tiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

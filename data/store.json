@@ -1,0 +1,787 @@
+{
+  "products": [
+    {
+      "id": "prod-verona-wall-hung",
+      "sku": "AT-CM-101-DEMO",
+      "name": "Verona Rimless Wall-Hung Commode",
+      "slug": "verona-rimless-wall-hung-commode",
+      "categoryId": "cat-commodes",
+      "subcategory": "Wall-Hung",
+      "pricePkr": 54500,
+      "compareAtPricePkr": null,
+      "stock": 14,
+      "lowStockThreshold": 4,
+      "images": [
+        "/src/assets/images/cat_commodes_rimless_1798652550472.jpg",
+        "/src/assets/images/hero_luxury_bathroom_1798652550332.jpg"
+      ],
+      "shortDescription": "Architectural wall-hung rimless toilet in glazed vitreous china with soft-close UF seat.",
+      "description": "Demo catalog listing. The Verona Wall-Hung Commode elevates floor space with concealed mounting hardware and a rimless tornado-flush interior that simplifies cleaning and conserves water on every cycle.",
+      "dimensions": "535 × 365 × 360 mm",
+      "material": "Vitreous China Ceramic",
+      "color": "Alpine White",
+      "finish": "Anti-Bacterial Gloss Glaze",
+      "warranty": "10 Years Ceramic Glaze (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Flush Type",
+          "value": "Rimless Tornado Dual Flush (3 / 4.5 L)"
+        },
+        {
+          "label": "Seat Cover",
+          "value": "UF Quick-Release Soft Close"
+        },
+        {
+          "label": "Mounting",
+          "value": "Concealed Frame (sold separately)"
+        },
+        {
+          "label": "Rough-in",
+          "value": "180 mm Bolt Spacing"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-kyoto-one-piece",
+      "sku": "AT-CM-102-DEMO",
+      "name": "Kyoto One-Piece Siphonic Commode",
+      "slug": "kyoto-one-piece-siphonic-commode",
+      "categoryId": "cat-commodes",
+      "subcategory": "One-Piece",
+      "pricePkr": 46800,
+      "compareAtPricePkr": null,
+      "stock": 9,
+      "lowStockThreshold": 3,
+      "images": [
+        "/src/assets/images/cat_commodes_rimless_1798652550472.jpg",
+        "/src/assets/images/cat_tiles_showroom_1798652550747.jpg"
+      ],
+      "shortDescription": "Seamless floor-standing one-piece ceramic commode with powerful low-noise siphonic flush.",
+      "description": "Demo catalog listing. Designed with an uninterrupted skirted ceramic profile for effortless exterior maintenance and refined modern geometry suitable for master suites across Pakistan.",
+      "dimensions": "680 × 375 × 760 mm",
+      "material": "High-Density Vitreous China",
+      "color": "Warm White",
+      "finish": "Nano-Glaze Gloss",
+      "warranty": "10 Years Ceramic / 3 Years Flush Mechanism (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": false,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Trap Style",
+          "value": "S-Trap 300 mm (12 inch)"
+        },
+        {
+          "label": "Flushing System",
+          "value": "Siphonic Jet Dual Flush"
+        },
+        {
+          "label": "Water Consumption",
+          "value": "3 / 6 Liters"
+        },
+        {
+          "label": "Seat Cover",
+          "value": "Slim Soft-Close UF"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-siena-fluted-vanity",
+      "sku": "AT-VN-201-DEMO",
+      "name": "Siena 150cm Fluted Double Vanity",
+      "slug": "siena-150cm-fluted-double-vanity",
+      "categoryId": "cat-vanities",
+      "subcategory": "Double-Sink",
+      "pricePkr": 148000,
+      "compareAtPricePkr": null,
+      "stock": 3,
+      "lowStockThreshold": 4,
+      "images": [
+        "/src/assets/images/cat_vanity_units_1798652550832.jpg",
+        "/src/assets/images/hero_luxury_bathroom_1798652550332.jpg"
+      ],
+      "shortDescription": "Floating forest-green fluted double vanity unit topped with honed travertine stone and dual undermount basins.",
+      "description": "Demo catalog listing. Built for humid bathroom environments using moisture-sealed marine plywood, vertical fluted front panels, brushed brass pulls, and soft-close German-style drawer runners.",
+      "dimensions": "1500 × 520 × 540 mm",
+      "material": "Moisture-Resistant Plywood & Honed Stone Top",
+      "color": "Forest Green / Travertine",
+      "finish": "Matte Lacquer & Honed Stone",
+      "warranty": "5 Years Cabinet Structure (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Configuration",
+          "value": "Wall-Hung Double Sink"
+        },
+        {
+          "label": "Drawers",
+          "value": "4 Soft-Close Storage Drawers"
+        },
+        {
+          "label": "Basins",
+          "value": "Dual Integrated Ceramic Basins Included"
+        },
+        {
+          "label": "Mirrors & Mixers",
+          "value": "Optional — Sold Separately"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-marlow-floating-vanity",
+      "sku": "AT-VN-202-DEMO",
+      "name": "Marlow 90cm Floating Vanity Set",
+      "slug": "marlow-90cm-floating-vanity-set",
+      "categoryId": "cat-vanities",
+      "subcategory": "Floating",
+      "pricePkr": 82500,
+      "compareAtPricePkr": null,
+      "stock": 7,
+      "lowStockThreshold": 3,
+      "images": [
+        "/src/assets/images/cat_vanity_units_1798652550832.jpg",
+        "/src/assets/images/cat_wash_basins_1798652551189.jpg"
+      ],
+      "shortDescription": "Compact floating vanity crafted for guest baths and apartments, paired with stone deck and ceramic basin.",
+      "description": "Demo catalog listing. Clean proportions and full-extension drawer storage keep everyday essentials tucked away while opening floor area.",
+      "dimensions": "900 × 480 × 500 mm",
+      "material": "Waterproof PVC-Core Board & Ceramic Top",
+      "color": "Deep Forest / Sand",
+      "finish": "Satin Matte",
+      "warranty": "3 Years Hardware & Finish (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Mounting",
+          "value": "Heavy-Duty Concealed Wall Brackets"
+        },
+        {
+          "label": "Tap Hole",
+          "value": "Single Deck-Mount or Wall-Mount Option"
+        },
+        {
+          "label": "Storage",
+          "value": "2 Soft-Close Drawers"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-alora-vessel-basin",
+      "sku": "AT-WB-301-DEMO",
+      "name": "Alora Matte Oval Vessel Basin",
+      "slug": "alora-matte-oval-vessel-basin",
+      "categoryId": "cat-basins",
+      "subcategory": "Vessel",
+      "pricePkr": 24900,
+      "compareAtPricePkr": null,
+      "stock": 18,
+      "lowStockThreshold": 5,
+      "images": [
+        "/src/assets/images/cat_wash_basins_1798652551189.jpg",
+        "/src/assets/images/cat_vanity_units_1798652550832.jpg"
+      ],
+      "shortDescription": "Ultra-thin rim countertop ceramic vessel basin with a velvety matte white architectural glaze.",
+      "description": "Demo catalog listing. Sculpted with delicate 5mm walls from fine fireclay ceramic, the Alora Oval Basin pairs effortlessly with tall deck-mounted or wall-mounted brushed champagne mixers.",
+      "dimensions": "580 × 380 × 145 mm",
+      "material": "Fine Fireclay Ceramic",
+      "color": "Matte Ivory White",
+      "finish": "Silky Matte Anti-Stain",
+      "warranty": "7 Years Ceramic (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Installation",
+          "value": "Countertop / Above-Counter"
+        },
+        {
+          "label": "Overflow",
+          "value": "No Overflow (Requires Unslotted Waste)"
+        },
+        {
+          "label": "Drain Size",
+          "value": "45 mm Standard"
+        },
+        {
+          "label": "Rim Thickness",
+          "value": "5 mm Slim Edge"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-monza-pedestal-basin",
+      "sku": "AT-WB-302-DEMO",
+      "name": "Monza Architectural Countertop Basin",
+      "slug": "monza-architectural-countertop-basin",
+      "categoryId": "cat-basins",
+      "subcategory": "Countertop",
+      "pricePkr": 29500,
+      "compareAtPricePkr": null,
+      "stock": 11,
+      "lowStockThreshold": 4,
+      "images": [
+        "/src/assets/images/cat_wash_basins_1798652551189.jpg",
+        "/src/assets/images/cat_tiles_showroom_1798652550747.jpg"
+      ],
+      "shortDescription": "Soft rectangular ceramic basin engineered for wide stone vanity counters and boutique powder rooms.",
+      "description": "Demo catalog listing. Generous internal depth minimizes splash while refined straight corners complement contemporary brassware.",
+      "dimensions": "600 × 410 × 150 mm",
+      "material": "Vitreous China",
+      "color": "Pure White",
+      "finish": "High-Gloss Ceramic Glaze",
+      "warranty": "7 Years Ceramic (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Installation",
+          "value": "Countertop"
+        },
+        {
+          "label": "Tap Hole",
+          "value": "None (Use Tall or Wall Mixer)"
+        },
+        {
+          "label": "Drain Outlet",
+          "value": "Center 45 mm"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-brera-tall-mixer",
+      "sku": "AT-FM-401-DEMO",
+      "name": "Brera Tall Basin Mixer — Champagne Brass",
+      "slug": "brera-tall-basin-mixer-champagne",
+      "categoryId": "cat-faucets",
+      "subcategory": "Tall Vessel Mixers",
+      "pricePkr": 19800,
+      "compareAtPricePkr": null,
+      "stock": 22,
+      "lowStockThreshold": 6,
+      "images": [
+        "/src/assets/images/cat_wash_basins_1798652551189.jpg",
+        "/src/assets/images/cat_faucets_showers_1798652551319.jpg"
+      ],
+      "shortDescription": "Solid lead-free brass tall basin mixer with PVD brushed champagne finish and ceramic disc cartridge.",
+      "description": "Demo catalog listing. Engineered specifically to pair with countertop vessel basins. Features a low-splash aerated stream and smooth single-lever temperature control.",
+      "dimensions": "H 310 mm · Spout Reach 165 mm",
+      "material": "Solid Forged Brass",
+      "color": "Brushed Champagne Sand",
+      "finish": "PVD Brushed Coating",
+      "warranty": "5 Years Cartridge & Finish (Demo Spec)",
+      "isFragile": false,
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Cartridge",
+          "value": "35 mm Sedal-Grade Ceramic Disc"
+        },
+        {
+          "label": "Aerator",
+          "value": "Water-Saving Honeycomb Aerator"
+        },
+        {
+          "label": "Inlet Hoses",
+          "value": "2 × Braided Stainless Hot/Cold Included"
+        },
+        {
+          "label": "Operating Pressure",
+          "value": "0.5 – 5.0 Bar"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-atelier-shower-system",
+      "sku": "AT-SH-501-DEMO",
+      "name": "Atelier Thermostatic Rainfall Shower Column",
+      "slug": "atelier-thermostatic-rainfall-shower-column",
+      "categoryId": "cat-showers",
+      "subcategory": "Thermostatic",
+      "pricePkr": 44500,
+      "compareAtPricePkr": null,
+      "stock": 6,
+      "lowStockThreshold": 3,
+      "images": [
+        "/src/assets/images/cat_faucets_showers_1798652551319.jpg",
+        "/src/assets/images/hero_luxury_bathroom_1798652550332.jpg"
+      ],
+      "shortDescription": "Knurled-dial thermostatic shower column with square rain head, baton hand shower, and PVD brushed brass finish.",
+      "description": "Demo catalog listing. Maintains consistent water temperature despite household pressure shifts. Precision knurled controls offer confident grip even with wet hands.",
+      "dimensions": "Head 250 × 250 mm · Adjustable Height 860–1240 mm",
+      "material": "Solid Brass Body & Stainless Steel Head",
+      "color": "Brushed Champagne Brass",
+      "finish": "PVD Anti-Corrosion Brushed",
+      "warranty": "5 Years Valve & Coating (Demo Spec)",
+      "isFragile": false,
+      "isFeatured": true,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Valve Type",
+          "value": "Thermostatic Safety Stop (38°C)"
+        },
+        {
+          "label": "Nozzles",
+          "value": "Anti-Limescale Silicone Jets"
+        },
+        {
+          "label": "Hand Shower",
+          "value": "Cylindrical Metal Baton + 1.5m Hose"
+        },
+        {
+          "label": "Wall Center Distance",
+          "value": "150 mm Standard"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-solis-accessory-set",
+      "sku": "AT-AC-601-DEMO",
+      "name": "Solis Stone Countertop Accessory Trio",
+      "slug": "solis-stone-countertop-accessory-trio",
+      "categoryId": "cat-accessories",
+      "subcategory": "Dispenser Sets",
+      "pricePkr": 8900,
+      "compareAtPricePkr": null,
+      "stock": 25,
+      "lowStockThreshold": 6,
+      "images": [
+        "/src/assets/images/cat_tiles_showroom_1798652550747.jpg",
+        "/src/assets/images/cat_wash_basins_1798652551189.jpg"
+      ],
+      "shortDescription": "Curated stoneware soap dispenser, tumbler, and matching oval tray in warm champagne sand glaze.",
+      "description": "Demo catalog listing. Tactile matte ceramic accessories paired with rust-resistant brushed brass pump hardware to complete architectural vanity counters.",
+      "dimensions": "Tray 260 × 125 mm",
+      "material": "Glazed Stoneware & Brass Pump",
+      "color": "Champagne Sand",
+      "finish": "Speckled Matte Ceramic",
+      "warranty": "1 Year Pump Hardware (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Pieces Included",
+          "value": "Dispenser, Tumbler, Amenity Bottle & Tray"
+        },
+        {
+          "label": "Pump Mechanism",
+          "value": "304 Stainless Interior Spring"
+        },
+        {
+          "label": "Care",
+          "value": "Wipe with Damp Microfiber Cloth"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-tivoli-travertine-tile",
+      "sku": "AT-TL-701-DEMO",
+      "name": "Tivoli Ivory Travertine Porcelain Slab",
+      "slug": "tivoli-ivory-travertine-porcelain-slab",
+      "categoryId": "cat-tiles",
+      "subcategory": "Porcelain Slabs",
+      "pricePkr": 4650,
+      "compareAtPricePkr": null,
+      "stock": 320,
+      "lowStockThreshold": 40,
+      "images": [
+        "/src/assets/images/cat_tiles_showroom_1798652550747.jpg",
+        "/src/assets/images/hero_luxury_bathroom_1798652550332.jpg"
+      ],
+      "shortDescription": "Rectified large-format porcelain tile replicating vein-cut warm ivory travertine (priced per square meter).",
+      "description": "Demo catalog listing. Zero-sealing architectural alternative to natural stone. Suitable for bathroom walls, shower enclosures, and radiant residential flooring with subtle matte traction.",
+      "dimensions": "600 × 1200 × 9.5 mm",
+      "material": "Full-Body Rectified Porcelain",
+      "color": "Warm Ivory Vein-Cut",
+      "finish": "Natural Matte R10",
+      "warranty": "Surface Durability Guarantee (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Coverage",
+          "value": "Sold per Square Meter (1.44 m² per Box)"
+        },
+        {
+          "label": "Edge",
+          "value": "Laser-Rectified (2 mm Grout Recommended)"
+        },
+        {
+          "label": "Water Absorption",
+          "value": "< 0.5% (Wet-Area Rated)"
+        },
+        {
+          "label": "Slip Rating",
+          "value": "R10 Matte Grip"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-nordic-freestanding-tub",
+      "sku": "AT-OT-801-DEMO",
+      "name": "Nordic Sculptural Freestanding Bathtub",
+      "slug": "nordic-sculptural-freestanding-bathtub",
+      "categoryId": "cat-other",
+      "subcategory": "Bathtubs",
+      "pricePkr": 235000,
+      "compareAtPricePkr": null,
+      "stock": 2,
+      "lowStockThreshold": 2,
+      "images": [
+        "/src/assets/images/hero_luxury_bathroom_1798652550332.jpg",
+        "/src/assets/images/cat_commodes_rimless_1798652550472.jpg"
+      ],
+      "shortDescription": "Minimalist matte white double-ended soaking tub crafted from reinforced stone-resin composite.",
+      "description": "Demo catalog listing. Ergonomic backrest contours and exceptional thermal retention create a tranquil focal point in spacious master bathrooms.",
+      "dimensions": "1650 × 780 × 580 mm",
+      "material": "Solid Surface Stone Resin",
+      "color": "Matte White",
+      "finish": "Velvet Seamless Matte",
+      "warranty": "10 Years Structural Body (Demo Spec)",
+      "isFragile": true,
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "295 Liters"
+        },
+        {
+          "label": "Weight (Dry)",
+          "value": "115 kg"
+        },
+        {
+          "label": "Overflow",
+          "value": "Integrated Slotted Chrome/Brass Option"
+        },
+        {
+          "label": "Waste",
+          "value": "Pop-up Drain Assembly Included"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    },
+    {
+      "id": "prod-luxe-flush-plate",
+      "sku": "AT-OT-802-DEMO",
+      "name": "Linear Brushed Brass Dual-Flush Plate",
+      "slug": "linear-brushed-brass-dual-flush-plate",
+      "categoryId": "cat-other",
+      "subcategory": "Flush Plates",
+      "pricePkr": 14200,
+      "compareAtPricePkr": null,
+      "stock": 0,
+      "lowStockThreshold": 4,
+      "images": [
+        "/src/assets/images/cat_commodes_rimless_1798652550472.jpg",
+        "/src/assets/images/cat_faucets_showers_1798652551319.jpg"
+      ],
+      "shortDescription": "Architectural recessed dual-flush actuator plate in brushed champagne sand to coordinate with wall-hung commodes.",
+      "description": "Demo catalog listing. Precision-milled metal faceplate designed for concealed cistern frames, offering quiet mechanical actuation.",
+      "dimensions": "246 × 165 × 12 mm",
+      "material": "Brushed Stainless Steel Plate",
+      "color": "Brushed Champagne Brass",
+      "finish": "Anti-Fingerprint PVD",
+      "warranty": "3 Years Mechanism (Demo Spec)",
+      "isFragile": false,
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isDemo": true,
+      "specifications": [
+        {
+          "label": "Actuation",
+          "value": "Front Mechanical Dual Flush"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Standard Concealed Cistern Frames"
+        }
+      ],
+      "createdAt": "2026-12-30T17:48:18.498Z",
+      "updatedAt": "2026-12-30T17:48:18.498Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-commodes",
+      "name": "Commodes",
+      "slug": "commodes",
+      "description": "Rimless, wall-hung, one-piece, and two-piece vitreous china toilets engineered for hygiene and quiet flushing.",
+      "image": "/src/assets/images/cat_commodes_rimless_1798652550472.jpg",
+      "subcategories": [
+        "One-Piece",
+        "Two-Piece",
+        "Wall-Hung",
+        "Rimless"
+      ],
+      "displayOrder": 1
+    },
+    {
+      "id": "cat-vanities",
+      "name": "Vanity Units",
+      "slug": "vanity-units",
+      "description": "Moisture-resistant architectural cabinetry in floating, freestanding, and double-sink configurations.",
+      "image": "/src/assets/images/cat_vanity_units_1798652550832.jpg",
+      "subcategories": [
+        "Floating",
+        "Freestanding",
+        "Double-Sink"
+      ],
+      "displayOrder": 2
+    },
+    {
+      "id": "cat-basins",
+      "name": "Wash Basins",
+      "slug": "wash-basins",
+      "description": "Sculpted countertop, vessel, pedestal, and wall-mounted ceramic basins finished with ultra-smooth glaze.",
+      "image": "/src/assets/images/cat_wash_basins_1798652551189.jpg",
+      "subcategories": [
+        "Countertop",
+        "Pedestal",
+        "Vessel",
+        "Wall-Mounted"
+      ],
+      "displayOrder": 3
+    },
+    {
+      "id": "cat-faucets",
+      "name": "Faucets & Mixers",
+      "slug": "faucets-and-mixers",
+      "description": "Solid brass basin mixers, tall vessel faucets, and concealed wall spouts in brushed champagne, chrome, and matte finishes.",
+      "image": "/src/assets/images/cat_faucets_showers_1798652551319.jpg",
+      "subcategories": [
+        "Basin Mixers",
+        "Wall-Mounted",
+        "Tall Vessel Mixers",
+        "Bath & Bidet"
+      ],
+      "displayOrder": 4
+    },
+    {
+      "id": "cat-showers",
+      "name": "Shower Systems",
+      "slug": "shower-systems",
+      "description": "Thermostatic rainfall columns, concealed ceiling heads, and precision hand-shower assemblies.",
+      "image": "/src/assets/images/cat_faucets_showers_1798652551319.jpg",
+      "subcategories": [
+        "Rainfall Sets",
+        "Thermostatic",
+        "Concealed Mixers",
+        "Hand Showers"
+      ],
+      "displayOrder": 5
+    },
+    {
+      "id": "cat-accessories",
+      "name": "Bathroom Accessories",
+      "slug": "bathroom-accessories",
+      "description": "Coordinated towel bars, stone dispensers, robe hooks, and brushed metal hardware sets.",
+      "image": "/src/assets/images/cat_tiles_showroom_1798652550747.jpg",
+      "subcategories": [
+        "Towel Rails",
+        "Dispenser Sets",
+        "Mirrors",
+        "Robe Hooks"
+      ],
+      "displayOrder": 6
+    },
+    {
+      "id": "cat-tiles",
+      "name": "Ceramic Tiles",
+      "slug": "ceramic-tiles",
+      "description": "Large-format travertine-effect porcelain slabs, honed slate wall tiles, and matte floor ceramics.",
+      "image": "/src/assets/images/cat_tiles_showroom_1798652550747.jpg",
+      "subcategories": [
+        "Porcelain Slabs",
+        "Wall Tiles",
+        "Floor Tiles",
+        "Feature Tiles"
+      ],
+      "displayOrder": 7
+    },
+    {
+      "id": "cat-other",
+      "name": "Other Sanitary Ware",
+      "slug": "other-sanitary-ware",
+      "description": "Concealed cistern frames, dual-flush plates, floor drains, angle valves, and architectural bathtubs.",
+      "image": "/src/assets/images/hero_luxury_bathroom_1798652550332.jpg",
+      "subcategories": [
+        "Bathtubs",
+        "Concealed Cisterns",
+        "Flush Plates",
+        "Floor Drains"
+      ],
+      "displayOrder": 8
+    }
+  ],
+  "orders": [],
+  "settings": {
+    "brandName": "AZAN TRADERS",
+    "tagline": "Shaped for Everyday Dignity.",
+    "urduBrandName": "اذان ٹریڈرز",
+    "urduTagline": "ہر روز کے سکون کا معیار",
+    "heroHeadline": "Crafted for comfort, built to last.",
+    "heroSubtitle": "Discover premium ceramics, sanitary ware and contemporary bathroom solutions at Azan Traders.",
+    "heroImage": "/src/assets/images/hero_luxury_bathroom_1798652550332.jpg",
+    "promoBannerEnabled": true,
+    "promoBannerText": "Nationwide delivery across Pakistan · Free standard delivery on orders over PKR 150,000",
+    "secondaryBannerTitle": "Curated For Modern Pakistani Homes",
+    "secondaryBannerSubtitle": "Architectural ceramics, water-efficient rimless commodes, and PVD brushed brassware selected for lasting daily performance.",
+    "secondaryBannerImage": "/src/assets/images/cat_vanity_units_1798652550832.jpg",
+    "phone": "+92 300 0000000",
+    "whatsappNumber": "923000000000",
+    "email": "sales@azantraders.pk",
+    "showroomAddress": "Showroom Address (Editable in Admin Console), Main Boulevard, Lahore",
+    "showroomHours": "Mon – Sat: 10:00 AM – 8:00 PM · Sunday: By Appointment",
+    "city": "Lahore",
+    "freeDeliveryThresholdPkr": 150000,
+    "defaultShippingRatePkr": 2500,
+    "defaultFragileSurchargePkr": 1500,
+    "shippingZones": [
+      {
+        "city": "Lahore",
+        "province": "Punjab",
+        "ratePkr": 1200,
+        "fragileSurchargePkr": 800,
+        "estimatedDays": "1–2 Business Days"
+      },
+      {
+        "city": "Karachi",
+        "province": "Sindh",
+        "ratePkr": 3200,
+        "fragileSurchargePkr": 2000,
+        "estimatedDays": "3–5 Business Days"
+      },
+      {
+        "city": "Islamabad",
+        "province": "Islamabad Capital Territory",
+        "ratePkr": 2000,
+        "fragileSurchargePkr": 1200,
+        "estimatedDays": "2–3 Business Days"
+      },
+      {
+        "city": "Rawalpindi",
+        "province": "Punjab",
+        "ratePkr": 2000,
+        "fragileSurchargePkr": 1200,
+        "estimatedDays": "2–3 Business Days"
+      },
+      {
+        "city": "Faisalabad",
+        "province": "Punjab",
+        "ratePkr": 1800,
+        "fragileSurchargePkr": 1000,
+        "estimatedDays": "2–3 Business Days"
+      },
+      {
+        "city": "Multan",
+        "province": "Punjab",
+        "ratePkr": 2200,
+        "fragileSurchargePkr": 1400,
+        "estimatedDays": "2–4 Business Days"
+      },
+      {
+        "city": "Peshawar",
+        "province": "Khyber Pakhtunkhwa",
+        "ratePkr": 2800,
+        "fragileSurchargePkr": 1600,
+        "estimatedDays": "3–5 Business Days"
+      },
+      {
+        "city": "Quetta",
+        "province": "Balochistan",
+        "ratePkr": 3800,
+        "fragileSurchargePkr": 2200,
+        "estimatedDays": "4–7 Business Days"
+      },
+      {
+        "city": "Sialkot",
+        "province": "Punjab",
+        "ratePkr": 1800,
+        "fragileSurchargePkr": 1000,
+        "estimatedDays": "2–3 Business Days"
+      },
+      {
+        "city": "Gujranwala",
+        "province": "Punjab",
+        "ratePkr": 1600,
+        "fragileSurchargePkr": 900,
+        "estimatedDays": "1–3 Business Days"
+      },
+      {
+        "city": "Hyderabad",
+        "province": "Sindh",
+        "ratePkr": 3200,
+        "fragileSurchargePkr": 2000,
+        "estimatedDays": "3–5 Business Days"
+      }
+    ],
+    "bankTransferEnabled": true,
+    "bankName": "Configure Bank Name in Admin Settings",
+    "bankAccountTitle": "AZAN TRADERS",
+    "bankAccountNumber": "0000-0000000000",
+    "bankIban": "PK00XXXX0000000000000000",
+    "bankInstructions": "Please transfer the exact order total and enter your bank transaction reference ID below. Your order will be confirmed after administrator verification.",
+    "codEnabled": true,
+    "aboutStory": "Azan Traders curates architectural ceramics, sanitary ware, and contemporary bathroom fittings for homeowners, architects, and builders across Pakistan. Every showroom display pairs tactile European-inspired proportions with reliable after-sales parts and careful nationwide fragile handling.",
+    "updatedAt": "2026-12-30T17:48:18.498Z"
+  },
+  "customers": [],
+  "orderSeq": 1001
+}
